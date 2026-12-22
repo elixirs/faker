@@ -20,6 +20,7 @@
 - [Faker.Beer.En](lib/faker/beer/en.ex)
 - [Faker.Blockchain.Bitcoin](lib/faker/bitcoin.ex)
 - [Faker.Blockchain.Ethereum](lib/faker/blockchain/ethereum.ex)
+- [Faker.Blockchain.Nano](lib/faker/blockchain/nano.ex)
   <!-- C -->
 - [Faker.Cannabis](lib/faker/cannabis.ex)
 - [Faker.Cannabis.En](lib/faker/cannabis/en.ex)
